@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>JWS Kiosk - Masjid Jami Nurul Iman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="bg-layer"></div>
+  <div id="gallery-bg-layer" class="hidden"></div>
+  <div id="overlay-layer"></div>
+
+  <main class="jws-screen">
+
+    <header class="top-bar">
+      <div class="top-left" id="el-top-left">
+        <div id="el-day">Selasa</div>
+        <div id="el-date-masehi">1 Desember 2026</div>
+        <div id="el-date-hijri">22 Jumadilakhir 1448 H</div>
+      </div>
+
+      <div class="top-center" id="el-top-center">
+        <div
+          class="logo-box"
+          id="logo-box"
+          role="button"
+          tabindex="0"
+          title="Pengaturan (Klik Logo atau Tekan S)"
+          aria-label="Buka Pengaturan Tampilan"
+        >
+          <img
+            id="el-logo"
+            src="https://img.magnific.com/premium-vector/blue-mosque-with-blue-dome-mosque-logo_641822-993.jpg?w=740"
+            alt="Logo Masjid"
+          >
+        </div>
+        <div class="masjid-info" id="el-masjid-info">
+          <h1 id="el-title">MASJID JAMI NURUL IMAN</h1>
+          <p id="el-address">Jl. Raya Kota Depok, Jawa Barat • Telp: 0812-0000-0000</p>
+        </div>
+      </div>
+
+      <div class="top-right" id="el-top-right">
+        <div class="clock-widget" id="clock-widget">
+          <div class="clock-main" id="el-clock-hm">06:00</div>
+          <div class="clock-side">
+            <span id="el-ampm">AM</span>
+            <span id="el-sec">00</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="pages-viewport" id="pages-viewport">
+
+      <div class="kiosk-page active" id="page-1" data-page="1">
+        <div class="hero-space" id="el-hero-space">
+          <div class="hero-meta-left" id="el-meta-left">JWS-KIOSK • ID-1225</div>
+          <div class="hero-meta-right" id="el-meta-right">Masjid Jami Nurul Iman</div>
+        </div>
+
+        <div class="next-prayer-bar">
+          <div id="el-left-spacer"></div>
+          <div id="el-right-info">Isra Mi'raj 127 hari lagi</div>
+        </div>
+
+        <div class="prayer-strip">
+          <div class="prayer-col" data-sholat="subuh">
+            <div class="prayer-head head-subuh">Shubuh</div>
+            <div class="prayer-val" id="time-subuh">04:06</div>
+          </div>
+          <div class="prayer-col" data-sholat="syuruq">
+            <div class="prayer-head head-syuruq">Syuruq</div>
+            <div class="prayer-val" id="time-syuruq">05:25</div>
+          </div>
+          <div class="prayer-col" data-sholat="dzuhur">
+            <div class="prayer-head head-dzuhur">Dzuhur</div>
+            <div class="prayer-val" id="time-dzuhur">11:45</div>
+          </div>
+          <div class="prayer-col" data-sholat="ashar">
+            <div class="prayer-head head-ashar">Ashar</div>
+            <div class="prayer-val" id="time-ashar">15:10</div>
+          </div>
+          <div class="prayer-col" data-sholat="maghrib">
+            <div class="prayer-head head-maghrib">Maghrib</div>
+            <div class="prayer-val" id="time-maghrib">17:59</div>
+          </div>
+          <div class="prayer-col" data-sholat="isya">
+            <div class="prayer-head head-isya">Isya</div>
+            <div class="prayer-val" id="time-isya">19:12</div>
+          </div>
+        </div>
+
+        <div class="outside-countdown-bar">
+          <div id="el-outside-countdown">Menuju Waktu Dzuhur : -05:45:00</div>
+        </div>
+      </div>
+
+      <div class="kiosk-page" id="page-2" data-page="2">
+        <div class="jumat-grid">
+          <div class="jumat-card" id="jumat-card-imam">
+            <div class="jumat-role" id="jumat-role-imam">IMAM</div>
+            <div class="jumat-name" id="jumat-name-imam">Ust. H. Ahmad Fauzi, Lc</div>
+          </div>
+          <div class="jumat-card" id="jumat-card-khotib">
+            <div class="jumat-role" id="jumat-role-khotib">KHOTIB</div>
+            <div class="jumat-name" id="jumat-name-khotib">Dr. KH. M. Ridwan</div>
+          </div>
+          <div class="jumat-card" id="jumat-card-muadzin">
+            <div class="jumat-role" id="jumat-role-muadzin">MUADZIN</div>
+            <div class="jumat-name" id="jumat-name-muadzin">Bpk. Hendra Wijaya</div>
+          </div>
+          <div class="jumat-card" id="jumat-card-bilal">
+            <div class="jumat-role" id="jumat-role-bilal">BILAL</div>
+            <div class="jumat-name" id="jumat-name-bilal">Bpk. Salman Alfarisi</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kiosk-page" id="page-3" data-page="3">
+        <div class="announcement-center">
+          <div id="el-announcement-text">
+            PENGUMUMAN & LAPORAN KAS MASJID — Kajian Rutin ba'da Maghrib & Laporan Keuangan Mingguan DKM.
+          </div>
+
+          <div class="kas-card" id="el-kas-card" data-anim="stag">
+            <div class="kas-col">
+              <div class="kas-label">UANG MASUK</div>
+              <div class="kas-val" id="el-kas-masuk">Rp 2.500.000</div>
+            </div>
+            <div class="kas-col">
+              <div class="kas-label">DIGUNAKAN</div>
+              <div class="kas-val" id="el-kas-digunakan">Rp 1.200.000</div>
+            </div>
+            <div class="kas-col">
+              <div class="kas-label">SISA</div>
+              <div class="kas-val" id="el-kas-sisa">Rp 1.300.000</div>
+            </div>
+            <div class="kas-col kas-col-desc">
+              <div class="kas-label">KETERANGAN</div>
+              <div class="kas-desc" id="el-kas-keterangan">Infaq Jumat & Operasional Kebersihan Masjid</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kiosk-page" id="page-4" data-page="4">
+        <div class="gallery-stage" id="gallery-stage"></div>
+      </div>
+
+    </section>
+
+    <footer class="bottom-marquee">
+      <div class="marquee-track" id="el-marquee">
+        Janganlah engkau marah, niscaya bagimu surga • Luruskan dan rapatkan shaf sebelum sholat dimulai
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- OVERLAY FASE SHOLAT / ADZAN / IQOMAH / JUMAT KHUTBAH -->
+  <section id="prayer-phase-overlay" class="hidden" aria-live="polite">
+    <div class="phase-card">
+      <div id="phase-kicker" class="phase-kicker">MENUJU WAKTU SHOLAT</div>
+      <div id="phase-title" class="phase-title">DZUHUR</div>
+      <div id="phase-timer" class="phase-timer">03:00</div>
+      <div id="phase-message" class="phase-message"></div>
+      <button id="btn-stop-phase-test" type="button" class="btn-phase-stop hidden">Hentikan Test</button>
+    </div>
+  </section>
+
+  <!-- PANEL PENGATURAN DROPDOWN (PILIH 1-6) -->
+  <aside id="settings-modal" class="hidden">
+    <div class="settings-box">
+      <div class="settings-header">
+        <div class="settings-picker-wrap">
+          <label for="cfg-section-select" class="picker-label">Pilih Bagian:</label>
+          <select id="cfg-section-select" class="section-dropdown">
+            <option value="1">1. JWS</option>
+            <option value="2">2. Title Masjid, Running Text & Slide Halaman</option>
+            <option value="3">3. Petugas Sholat</option>
+            <option value="4">4. Galeri</option>
+            <option value="5">5. Pengumuman</option>
+            <option value="6">6. Pengaturan Umum</option>
+          </select>
+        </div>
+        <button id="btn-close-settings" type="button">✕ Tutup</button>
+      </div>
+
+      <div class="settings-body single-pane">
+
+        <!-- 1. JWS -->
+        <div class="setting-pane" data-pane="1">
+          <h3>1. JWS & Durasi / Ukuran Fase Sholat & Jum'at</h3>
+          <div class="row-3">
+            <label>Kota MyQuran: <input type="text" id="cfg-city-id"></label>
+            <label>W. Card: <input type="color" id="cfg-prayer-color"></label>
+            <label>Uk Card: <input type="number" id="cfg-prayer-size" step="0.1" min="2" max="8"></label>
+          </div>
+          <div class="row-4">
+            <label>Uk Head: <input type="number" id="cfg-head-size" step="0.1" min="1" max="4"></label>
+            <label>W. Sorot: <input type="color" id="cfg-spot-color"></label>
+            <label>W. CD: <input type="color" id="cfg-countdown-color"></label>
+            <label>Uk CD: <input type="number" id="cfg-countdown-size" step="0.1" min="1.2" max="5"></label>
+          </div>
+          <div class="row-2">
+            <label>Info Kanan: <input type="text" id="cfg-right-info"></label>
+            <label>W. Tgl: <input type="color" id="cfg-date-color"></label>
+          </div>
+          <div class="row-3">
+            <label>Tema Jam:
+              <select id="cfg-theme">
+                <option value="gold-classic">1. Emas Klasik</option>
+                <option value="emerald-modern">2. Zamrud Modern</option>
+                <option value="royal-kiosk">3. Biru Safir</option>
+                <option value="amber-warm">4. Hangat Amber</option>
+                <option value="ivory-minimal">5. Gading Minimal</option>
+                <option value="turquoise-night">6. Toska Malam</option>
+                <option value="crimson-majlis">7. Marun Majelis</option>
+                <option value="silver-slate">8. Perak Slate</option>
+              </select>
+            </label>
+            <label>Pos Jam:
+              <select id="cfg-clock-pos">
+                <option value="right">Kanan Atas</option>
+                <option value="left">Kiri Atas</option>
+                <option value="center-top">Tengah Atas</option>
+                <option value="center-transparent">Tengah</option>
+              </select>
+            </label>
+            <label>Font Jam:
+              <select id="cfg-clock-font">
+                <option value="tabular-modern">Sans</option>
+                <option value="mono-led">Mono</option>
+                <option value="serif-classic">Serif</option>
+                <option value="rounded-soft">Rounded</option>
+              </select>
+            </label>
+          </div>
+          <div class="row-3">
+            <label>Kotak Jam:
+              <select id="cfg-clock-style">
+                <option value="clean">Polos</option>
+                <option value="glass-pill">Glass</option>
+                <option value="bordered-frame">Bingkai</option>
+              </select>
+            </label>
+            <label>W. Jam: <input type="color" id="cfg-clock-color"></label>
+            <label>Uk Jam: <input type="number" id="cfg-clock-size" step="0.2" min="2" max="10"></label>
+          </div>
+
+          <div class="mini-section-title">Manual Durasi Fase (Menit) & Ukuran Font</div>
+          <div class="row-3">
+            <label>Menuju Sholat (mnt): <input type="number" id="cfg-dur-pre" min="0" max="60" step="1"></label>
+            <label>Adzan / Tausiyah (mnt): <input type="number" id="cfg-dur-adzan" min="0" max="60" step="1"></label>
+            <label>Iqomah / Khutbah (mnt): <input type="number" id="cfg-dur-iqomah" min="0" max="60" step="1"></label>
+          </div>
+          <div class="row-3">
+            <label>Font Menuju Sholat (rem): <input type="number" id="cfg-size-pre" min="1.2" max="8" step="0.2"></label>
+            <label>Font Adzan (rem): <input type="number" id="cfg-size-adzan" min="1.2" max="8" step="0.2"></label>
+            <label>Font Iqomah / Khutbah (rem): <input type="number" id="cfg-size-iqomah" min="1.2" max="8" step="0.2"></label>
+          </div>
+          <div class="row-2">
+            <label>Ukuran Waktu Mundur (rem): <input type="number" id="cfg-size-phase-timer" min="2" max="14" step="0.5"></label>
+            <label>Ukuran Teks Keterangan (rem): <input type="number" id="cfg-size-phase-msg" min="1" max="6" step="0.2"></label>
+          </div>
+
+          <div class="mini-section-title">Tombol Test Fase (Cepat / Durasi Penuh)</div>
+          <div class="test-btn-grid">
+            <button type="button" id="btn-test-pre" class="btn-test">Test Menuju Sholat (3m)</button>
+            <button type="button" id="btn-test-adzan" class="btn-test">Test Adzan (5m)</button>
+            <button type="button" id="btn-test-iqomah" class="btn-test">Test Iqomah (5m)</button>
+            <button type="button" id="btn-test-jumat-tausiyah" class="btn-test">Test Jum'at Tausiyah (5m)</button>
+            <button type="button" id="btn-test-jumat-adzan" class="btn-test">Test Jum'at Adzan (5m)</button>
+            <button type="button" id="btn-test-jumat-khutbah" class="btn-test">Test Jum'at Khutbah (10m)</button>
+          </div>
+        </div>
+
+        <!-- 2. TITLE MASJID, RUNNING TEXT & SLIDE HALAMAN -->
+        <div class="setting-pane hidden" data-pane="2">
+          <h3>2. Title Masjid, Running Text & Slide Halaman</h3>
+          <div class="row-2">
+            <label>Nama Masjid: <input type="text" id="cfg-title-text"></label>
+            <label>Alamat / Info: <input type="text" id="cfg-address-text"></label>
+          </div>
+          <div class="row-3">
+            <label>Posisi Title:
+              <select id="cfg-title-align">
+                <option value="left">Kiri</option>
+                <option value="center">Tengah</option>
+                <option value="right">Kanan</option>
+              </select>
+            </label>
+            <label>Warna Title: <input type="color" id="cfg-title-color"></label>
+            <label>Ukuran Title: <input type="number" id="cfg-title-size" step="0.1" min="1" max="6"></label>
+          </div>
+          <label>Running Text: <input type="text" id="cfg-marquee-text"></label>
+          <div class="row-3">
+            <label>W. Marquee: <input type="color" id="cfg-marquee-color"></label>
+            <label>Uk Marquee: <input type="number" id="cfg-marquee-size" step="0.1" min="1" max="5"></label>
+            <label>Speed (dtk): <input type="number" id="cfg-marquee-speed" min="5" max="120"></label>
+          </div>
+          <div class="page-toggle-grid">
+            <label class="chk-inline"><input type="checkbox" id="cfg-p1-active" checked> Hal 1 JWS</label>
+            <label class="chk-inline"><input type="checkbox" id="cfg-p2-active" checked> Hal 2 Jumat</label>
+            <label class="chk-inline"><input type="checkbox" id="cfg-p3-active" checked> Hal 3 Umum</label>
+            <label class="chk-inline"><input type="checkbox" id="cfg-p4-active" checked> Hal 4 Galeri</label>
+          </div>
+          <div class="row-4">
+            <label>Durasi 1 (dtk): <input type="number" id="cfg-p1-dur" min="3" max="300"></label>
+            <label>Durasi 2 (dtk): <input type="number" id="cfg-p2-dur" min="3" max="300"></label>
+            <label>Durasi 3 (dtk): <input type="number" id="cfg-p3-dur" min="3" max="300"></label>
+            <label>Durasi 4 (dtk): <input type="number" id="cfg-p4-dur" min="3" max="300"></label>
+          </div>
+        </div>
+
+        <!-- 3. PETUGAS SHOLAT -->
+        <div class="setting-pane hidden" data-pane="3">
+          <h3>3. Petugas Sholat</h3>
+          <div class="row-2">
+            <label>Imam: <input type="text" id="cfg-imam-name"></label>
+            <label>Khotib: <input type="text" id="cfg-khotib-name"></label>
+          </div>
+          <div class="row-2">
+            <label>Muadzin: <input type="text" id="cfg-muadzin-name"></label>
+            <label>Bilal: <input type="text" id="cfg-bilal-name"></label>
+          </div>
+          <div class="row-4">
+            <label>W. Label: <input type="color" id="cfg-role-color"></label>
+            <label>Uk Label: <input type="number" id="cfg-role-size" step="0.1" min="1" max="6"></label>
+            <label>W. Nama: <input type="color" id="cfg-name-color"></label>
+            <label>Uk Nama: <input type="number" id="cfg-name-size" step="0.1" min="1.2" max="7"></label>
+          </div>
+        </div>
+
+        <!-- 4. GALERI -->
+        <div class="setting-pane hidden" data-pane="4">
+          <div class="gallery-head-row">
+            <h3>4. Galeri (8 Foto)</h3>
+            <label class="inline-dur">Durasi Foto (dtk):
+              <input type="number" id="cfg-gallery-interval" min="2" max="120">
+            </label>
+          </div>
+          <div class="gallery-slots-list">
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g1-chk" title="Foto 1">
+              <span class="g-num">1</span>
+              <input type="text" id="cfg-g1-url" placeholder="Link URL Foto 1...">
+              <input type="text" id="cfg-g1-caption" placeholder="Keterangan Foto 1...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g2-chk" title="Foto 2">
+              <span class="g-num">2</span>
+              <input type="text" id="cfg-g2-url" placeholder="Link URL Foto 2...">
+              <input type="text" id="cfg-g2-caption" placeholder="Keterangan Foto 2...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g3-chk" title="Foto 3">
+              <span class="g-num">3</span>
+              <input type="text" id="cfg-g3-url" placeholder="Link URL Foto 3...">
+              <input type="text" id="cfg-g3-caption" placeholder="Keterangan Foto 3...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g4-chk" title="Foto 4">
+              <span class="g-num">4</span>
+              <input type="text" id="cfg-g4-url" placeholder="Link URL Foto 4...">
+              <input type="text" id="cfg-g4-caption" placeholder="Keterangan Foto 4...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g5-chk" title="Foto 5">
+              <span class="g-num">5</span>
+              <input type="text" id="cfg-g5-url" placeholder="Link URL Foto 5...">
+              <input type="text" id="cfg-g5-caption" placeholder="Keterangan Foto 5...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g6-chk" title="Foto 6">
+              <span class="g-num">6</span>
+              <input type="text" id="cfg-g6-url" placeholder="Link URL Foto 6...">
+              <input type="text" id="cfg-g6-caption" placeholder="Keterangan Foto 6...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g7-chk" title="Foto 7">
+              <span class="g-num">7</span>
+              <input type="text" id="cfg-g7-url" placeholder="Link URL Foto 7...">
+              <input type="text" id="cfg-g7-caption" placeholder="Keterangan Foto 7...">
+            </div>
+            <div class="g-slot-row">
+              <input type="checkbox" id="cfg-g8-chk" title="Foto 8">
+              <span class="g-num">8</span>
+              <input type="text" id="cfg-g8-url" placeholder="Link URL Foto 8...">
+              <input type="text" id="cfg-g8-caption" placeholder="Keterangan Foto 8...">
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. PENGUMUMAN -->
+        <div class="setting-pane hidden" data-pane="5">
+          <h3>5. Pengumuman & Card Kas</h3>
+          <label>Teks Pengumuman:
+            <textarea id="cfg-announcement-text" rows="2"></textarea>
+          </label>
+          <div class="row-2">
+            <label>Warna Teks: <input type="color" id="cfg-announcement-color"></label>
+            <label>Ukuran Teks (rem): <input type="number" id="cfg-announcement-size" step="0.1" min="1.2" max="7"></label>
+          </div>
+
+          <div class="mini-section-title">Card Kas (Uang Masuk, Digunakan, Sisa & Keterangan)</div>
+          <div class="row-3">
+            <label>Uang Masuk: <input type="text" id="cfg-kas-masuk"></label>
+            <label>Digunakan: <input type="text" id="cfg-kas-digunakan"></label>
+            <label>Sisa: <input type="text" id="cfg-kas-sisa"></label>
+          </div>
+          <div class="row-2">
+            <label>Keterangan: <input type="text" id="cfg-kas-keterangan"></label>
+            <label>Gaya Card:
+              <select id="cfg-kas-anim">
+                <option value="stag">Stag (Diam)</option>
+                <option value="fade">Fade</option>
+                <option value="slide-lr">Show Kiri Kanan</option>
+                <option value="shutter">Buka Tutup Layar</option>
+              </select>
+            </label>
+          </div>
+          <div class="row-4">
+            <label>W. Teks Card: <input type="color" id="cfg-kas-color"></label>
+            <label>W. Label / Ket: <input type="color" id="cfg-kas-label-color"></label>
+            <label>Uk Angka (rem): <input type="number" id="cfg-kas-size" step="0.1" min="1" max="6"></label>
+            <label>Uk Ket (rem): <input type="number" id="cfg-kas-desc-size" step="0.1" min="1" max="5"></label>
+          </div>
+        </div>
+
+        <!-- 6. PENGATURAN UMUM -->
+        <div class="setting-pane hidden" data-pane="6">
+          <h3>6. Pengaturan Umum</h3>
+          <div class="row-2">
+            <label>Mode BG:
+              <select id="cfg-bg-mode">
+                <option value="image">Image Link</option>
+                <option value="gradient4">Gradien 4 Warna</option>
+              </select>
+            </label>
+            <label>Gelap (%): <input type="number" id="cfg-overlay" min="0" max="95" step="5"></label>
+          </div>
+          <div id="bg-image-fields">
+            <label>URL Background: <input type="text" id="cfg-bg-url"></label>
+          </div>
+          <div id="bg-gradient-fields" class="hidden">
+            <div class="row-4">
+              <label>W1: <input type="color" id="cfg-grad-1"></label>
+              <label>W2: <input type="color" id="cfg-grad-2"></label>
+              <label>W3: <input type="color" id="cfg-grad-3"></label>
+              <label>W4: <input type="color" id="cfg-grad-4"></label>
+            </div>
+          </div>
+          <div class="row-2">
+            <label>Logo:
+              <select id="cfg-logo-select">
+                <option value="https://img.magnific.com/premium-vector/blue-mosque-with-blue-dome-mosque-logo_641822-993.jpg?w=740">Kubah Biru 740</option>
+                <option value="https://img.magnific.com/premium-vector/blue-mosque-with-blue-dome-mosque-logo_641822-993.jpg?w=360">Kubah Biru 360</option>
+                <option value="https://img.magnific.com/premium-vector/blue-mosque-with-blue-dome-mosque-logo_641822-993.jpg?w=1060">Kubah Biru 1060</option>
+                <option value="custom">Custom URL</option>
+                <option value="none">Sembunyikan</option>
+              </select>
+            </label>
+            <label>Uk Logo: <input type="number" id="cfg-logo-size" step="0.2" min="2" max="10"></label>
+          </div>
+          <div id="logo-custom-field" class="hidden">
+            <label>URL Logo Custom: <input type="text" id="cfg-logo-custom-url" placeholder="https://..."></label>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="settings-footer">
+        <button id="btn-reset-default" class="btn-danger" type="button">Reset Default</button>
+        <button id="btn-save-settings" class="btn-primary" type="button">Simpan & Terapkan</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- POPUP KEAMANAN -->
+  <aside id="security-popup-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="security-popup-title">
+    <div class="security-popup-card">
+      <div class="security-badge">SECURITY ACCESS</div>
+      <div class="security-icon" aria-hidden="true">🔐</div>
+      <h2 id="security-popup-title">Verifikasi Password Nama Masjid</h2>
+      <p class="security-subtitle">
+        Mengubah nama masjid memerlukan password keamanan. JANAGN UBAH KECUALI ANDA MEMAILIKI Password
+      </p>
+
+      <div class="security-input-group">
+        <label for="cfg-security-password">Masukkan Password</label>
+        <input
+          type="password"
+          id="cfg-security-password"
+          placeholder="Masukkan password..."
+          autocomplete="off"
+        >
+        <p id="security-error-msg" class="security-error hidden">
+          Password salah. Silakan coba lagi. atau hubungi devlover
+        </p>
+      </div>
+
+      <div class="security-actions">
+        <button type="button" id="btn-cancel-security" class="btn-secondary">Batal</button>
+        <button type="button" id="btn-confirm-security" class="btn-primary">Konfirmasi</button>
+      </div>
+
+      <div class="security-promo-box">
+        <p class="security-promo-text">
+          silakan hubungi <strong>0895333610046</strong>, atau
+          <a href="https://romeoaditya.dev/" target="_blank" rel="noopener noreferrer">https://romeoaditya.dev/</a>
+          unt update, upgrade, tambah fitur dan lainya
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
