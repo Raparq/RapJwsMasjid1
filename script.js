@@ -2,10 +2,11 @@ const FALLBACK_BG_URL = "https://images.unsplash.com/photo-1512632578888-169bbbc
 const TITLE_SECURITY_PASSWORD = "romeoaditya";
 
 /* Ganti dengan URL Firebase Realtime Database Anda (tanpa slash di akhir) */
-const FIREBASE_DATABASE_URL = "https://YOUR-PROJECT-ID-default-rtdb.firebaseio.com";
+const FIREBASE_DATABASE_URL = "https://jwsrap-394be-default-rtdb.firebaseio.com";
 const FIREBASE_CONFIG_PATH = "/jws_config.json";
 const FIREBASE_SYNC_INTERVAL_MS = 15000;
 const SCHEDULE_RETRY_COOLDOWN_MS = 60000;
+/* Ganti dengan URL Firebase Realtime Database Anda (tanpa slash di akhir) */
 
 const DEFAULT_GALLERY_ITEMS = [
   { checked: true, url: "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1920&q=80", caption: "KEGIATAN KERJABAKTI HARI MINGGU KEMARIN" },
